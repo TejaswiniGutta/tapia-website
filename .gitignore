@@ -1,0 +1,19 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*~
+
+# Editor settings
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Python (local serving / tooling)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
